@@ -6,7 +6,7 @@
   "assets": { "directory": "./build/v8/deploy" },
   "workers_dev": true,
   // Own address; the workers.dev address above keeps working.
-  "routes": [{ "pattern": "nanocompass.smallscope.org", "custom_domain": true }],
+  "routes": [{ "pattern": "nanocompass.tinymatter.org", "custom_domain": true }],
   "preview_urls": true,
   "previews": {}
 }
